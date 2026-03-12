@@ -12,7 +12,7 @@ npx skills add your-username/my-skills
 npx skills add https://github.com/your-username/my-skills
 
 # 安装特定 skill
-npx skills add your-username/my-skills --skill chrome-webpage-scraper
+npx skills add your-username/my-skills --skill android-svg-to-vector-asset
 
 # 全局安装
 npx skills add your-username/my-skills -g
@@ -25,7 +25,7 @@ npx skills add your-username/my-skills --agent cursor
 
 | Skill | 说明 |
 |-------|------|
-| [chrome-webpage-scraper](skills/chrome-webpage-scraper/) | 通过 Chrome DevTools Protocol (CDP) 连接 Chrome 浏览器，抓取网页内容、提取 DOM 元素和特定数据 |
+| [android-svg-to-vector-asset](skills/android-svg-to-vector-asset/) | 在 Android 项目中将导入的 SVG 自动转为 Vector Drawable，Flutter 项目保持 SVG 原样；支持 Figma 还原 UI 与手动拖入 SVG 两种场景 |
 
 ## Skill 目录结构
 
